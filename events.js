@@ -215,6 +215,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "The Apex Experience",
+    date: "2027-04-18",
+    dateLabel: "Sun, Apr 18, 2027",
+    track: "Toronto Motorsports Park",
+    configuration: "",
+    category: "School",
+    host: "Toronto Motorsports Park",
+    times: "9:00 AM – 4:00 PM",
+    cost: "$450",
+    novice: true,
+    notes: "Full-day introductory high-performance driving program in your own roadworthy vehicle, delivered by Pinnacle Advanced Driving Academy instructors: classroom sessions, on-track exercises, instructor feedback and track lapping time. No previous track experience required; valid driver's licence required.",
+    register: "https://torontomotorsportspark.com/the-apex-experience/",
+    source: "https://torontomotorsportspark.com/the-apex-experience/",
+    lastVerified: "2026-12-01"
+  },
+  {
     title: "Driver Education (DE) Weekend",
     date: "2027-05-01",
     dateLabel: "Sat–Sun, May 1–2, 2027",
@@ -261,6 +277,22 @@ window.OTD_EVENTS = [
     register: "https://driveteq.ca/events/driveteq-advanced-open-track-day-may-2027/",
     source: "https://driveteq.ca/events/driveteq-advanced-open-track-day-may-2027/",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "The Apex Experience",
+    date: "2027-05-29",
+    dateLabel: "Sat, May 29, 2027",
+    track: "Toronto Motorsports Park",
+    configuration: "",
+    category: "School",
+    host: "Toronto Motorsports Park",
+    times: "10:00 AM – 5:00 PM",
+    cost: "$450",
+    novice: true,
+    notes: "Full-day introductory high-performance driving program in your own roadworthy vehicle, delivered by Pinnacle Advanced Driving Academy instructors: classroom sessions, on-track exercises, instructor feedback and track lapping time. No previous track experience required; valid driver's licence required. Times for this date are from TMP's official Facebook post (Nov 28, 2026).",
+    register: "https://torontomotorsportspark.com/the-apex-experience/",
+    source: "https://torontomotorsportspark.com/the-apex-experience/",
+    lastVerified: "2026-12-01"
   },
   {
     title: "DriveTeq Track Day – Shut-Up & Drive 2027",
