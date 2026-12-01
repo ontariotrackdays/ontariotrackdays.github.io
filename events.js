@@ -215,6 +215,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Driver Education (DE) Weekend",
+    date: "2027-05-01",
+    dateLabel: "Sat–Sun, May 1–2, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "",
+    category: "School",
+    host: "PCA UCR",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Driver Education (DE) weekend at Canadian Tire Motorsport Park, May 1–2, 2027. Track configuration, session times and cost have not been published by PCA UCR. Registration opens midnight New Year's Eve via the event page.",
+    register: "https://pcaucr.org/ucrevent/may-driver-education-de-ctmp/",
+    source: "https://pcaucr.org/ucrevent/may-driver-education-de-ctmp/",
+    lastVerified: "2026-12-01"
+  },
+  {
     title: "DriveTeq Track Day – Mosport MAY-HEM 2027",
     date: "2027-05-05",
     dateLabel: "Wed, May 5, 2027",
@@ -279,6 +295,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Driver Education (DE) Weekend",
+    date: "2027-06-12",
+    dateLabel: "Sat–Sun, Jun 12–13, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "",
+    category: "School",
+    host: "PCA UCR",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Driver Education (DE) weekend at Canadian Tire Motorsport Park, June 12–13, 2027. Track configuration, session times and cost have not been published by PCA UCR. Registration opens midnight New Year's Eve via the event page.",
+    register: "https://pcaucr.org/ucrevent/june-driver-education-de-ctmp-2/",
+    source: "https://pcaucr.org/ucrevent/june-driver-education-de-ctmp-2/",
+    lastVerified: "2026-12-01"
+  },
+  {
     title: "VARAC Vintage Grand Prix — Street Car Lapping",
     date: "2027-06-17",
     dateLabel: "Thu, Jun 17, 2027",
@@ -327,6 +359,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Driver Education (DE) Weekend",
+    date: "2027-07-17",
+    dateLabel: "Sat–Sun, Jul 17–18, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "",
+    category: "School",
+    host: "PCA UCR",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Driver Education (DE) weekend at Canadian Tire Motorsport Park, July 17–18, 2027. Track configuration, session times and cost have not been published by PCA UCR. Registration opens midnight New Year's Eve via the event page.",
+    register: "https://pcaucr.org/ucrevent/july-driver-education-de-ctmp-2/",
+    source: "https://pcaucr.org/ucrevent/july-driver-education-de-ctmp-2/",
+    lastVerified: "2026-12-01"
+  },
+  {
     title: "DriveTeq Track Day – Dawg Days of Summer 2027",
     date: "2027-07-22",
     dateLabel: "Thu, Jul 22, 2027",
@@ -357,6 +405,22 @@ window.OTD_EVENTS = [
     register: "https://driveteq.ca/events/driveteq-track-day-august-twelve-x-two-2027/",
     source: "https://driveteq.ca/events/driveteq-track-day-august-twelve-x-two-2027/",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "Driver Education (DE) Weekend",
+    date: "2027-08-13",
+    dateLabel: "Fri–Sun, Aug 13–15, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "",
+    category: "School",
+    host: "PCA UCR",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Driver Education (DE) weekend at Canadian Tire Motorsport Park, August 13–15, 2027, in conjunction with PCA UCR's 30th Annual CanAm Club Race. Track configuration, session times and cost have not been published by PCA UCR. Registration opens midnight New Year's Eve via the event page.",
+    register: "https://pcaucr.org/ucrevent/july-driver-education-de-ctmp-3/",
+    source: "https://pcaucr.org/ucrevent/july-driver-education-de-ctmp-3/",
+    lastVerified: "2026-12-01"
   },
   {
     title: "DriveTeq Track Day – Back to School 2027",
@@ -423,6 +487,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Driver Education (DE) Weekend",
+    date: "2027-09-25",
+    dateLabel: "Sat–Sun, Sep 25–26, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "",
+    category: "School",
+    host: "PCA UCR",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Driver Education (DE) weekend at Canadian Tire Motorsport Park, September 25–26, 2027. Track configuration, session times and cost have not been published by PCA UCR. Registration opens midnight New Year's Eve via the event page.",
+    register: "https://pcaucr.org/ucrevent/july-driver-education-de-ctmp-4/",
+    source: "https://pcaucr.org/ucrevent/july-driver-education-de-ctmp-4/",
+    lastVerified: "2026-12-01"
+  },
+  {
     title: "DriveTeq OPEN TRACK Day – September 2027",
     date: "2027-09-29",
     dateLabel: "Wed, Sep 29, 2027",
@@ -453,5 +533,21 @@ window.OTD_EVENTS = [
     register: "https://driveteq.ca/events/driveteq-track-day-still-feel-my-toes-2027/",
     source: "https://driveteq.ca/events/driveteq-track-day-still-feel-my-toes-2027/",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "Driver Education (DE) Weekend",
+    date: "2027-10-16",
+    dateLabel: "Sat–Sun, Oct 16–17, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "",
+    category: "School",
+    host: "PCA UCR",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Driver Education (DE) weekend at Canadian Tire Motorsport Park, October 16–17, 2027. Track configuration, session times and cost have not been published by PCA UCR. Registration opens midnight New Year's Eve via the event page.",
+    register: "https://pcaucr.org/ucrevent/october-driver-education-de-ctmp-2/",
+    source: "https://pcaucr.org/ucrevent/october-driver-education-de-ctmp-2/",
+    lastVerified: "2026-12-01"
   }
 ];
