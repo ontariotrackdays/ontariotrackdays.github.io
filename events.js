@@ -375,6 +375,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Mosport HPDE and Time Trial",
+    date: "2027-06-28",
+    dateLabel: "Mon–Tue, Jun 28–29, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "HPDE",
+    host: "COM Sports Car Club",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "COM Sports Car Club (COMSCC) HPDE and time-trial weekend on the Grand Prix Circuit. Two-day registration only — single-day attendance is standby through the registrar. Open to all drivers 18+ with a valid driver's licence; a COMSCC annual membership is included in registration for non-members. No sound limit enforced. Session times and cost have not been published.",
+    register: "https://www.motorsportreg.com/events/mosport-hpde-time-trial-canadian-tire-motorsport-park-gp-com-sports-car-club-370019",
+    source: "https://www.motorsportreg.com/events/mosport-hpde-time-trial-canadian-tire-motorsport-park-gp-com-sports-car-club-370019",
+    lastVerified: "2026-12-01"
+  },
+  {
     title: "DriveTeq OPEN TRACK Day – July 2027",
     date: "2027-07-14",
     dateLabel: "Wed, Jul 14, 2027",
