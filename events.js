@@ -199,6 +199,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Raser Motorsports — DDT Track Day",
+    date: "2027-05-15",
+    dateLabel: "Sat, May 15, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Driver Development Track (DDT)",
+    category: "HPDE",
+    host: "Raser Motorsports",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Lapping / HPDE day on the Driver Development Track (DDT) at Canadian Tire Motorsport Park. Session times and cost have not been published by Raser Motorsports; registration announcement to come.",
+    register: "",
+    source: "https://www.raser.ca/",
+    lastVerified: "2026-12-07"
+  },
+  {
     title: "The Apex Experience",
     date: "2027-05-29",
     dateLabel: "Sat, May 29, 2027",
@@ -213,6 +229,22 @@ window.OTD_EVENTS = [
     register: "https://torontomotorsportspark.com/the-apex-experience/",
     source: "https://torontomotorsportspark.com/the-apex-experience/",
     lastVerified: "2026-12-01"
+  },
+  {
+    title: "Raser Motorsports — DDT Track Day",
+    date: "2027-05-29",
+    dateLabel: "Sat, May 29, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Driver Development Track (DDT)",
+    category: "HPDE",
+    host: "Raser Motorsports",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Lapping / HPDE day on the Driver Development Track (DDT) at Canadian Tire Motorsport Park. Session times and cost have not been published by Raser Motorsports; registration announcement to come.",
+    register: "",
+    source: "https://www.raser.ca/",
+    lastVerified: "2026-12-07"
   },
   {
     title: "DriveTeq Track Day – Shut-Up & Drive 2027",
@@ -311,6 +343,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-12-01"
   },
   {
+    title: "Raser Motorsports — GP Track Day",
+    date: "2027-07-02",
+    dateLabel: "Fri, Jul 2, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "HPDE",
+    host: "Raser Motorsports",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "GP Track Day on the Grand Prix Circuit at Canadian Tire Motorsport Park. Session times and cost have not been published by Raser Motorsports; registration announcement to come.",
+    register: "",
+    source: "https://www.raser.ca/",
+    lastVerified: "2026-12-07"
+  },
+  {
     title: "DriveTeq OPEN TRACK Day – July 2027",
     date: "2027-07-14",
     dateLabel: "Wed, Jul 14, 2027",
@@ -357,6 +405,22 @@ window.OTD_EVENTS = [
     register: "https://driveteq.ca/events/driveteq-track-day-dawg-days-of-summer-2027/",
     source: "https://driveteq.ca/events/driveteq-track-day-dawg-days-of-summer-2027/",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "Raser Motorsports — DDT Track Day",
+    date: "2027-08-01",
+    dateLabel: "Sun, Aug 1, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Driver Development Track (DDT)",
+    category: "HPDE",
+    host: "Raser Motorsports",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Lapping / HPDE day on the Driver Development Track (DDT) at Canadian Tire Motorsport Park. Session times and cost have not been published by Raser Motorsports; registration announcement to come.",
+    register: "",
+    source: "https://www.raser.ca/",
+    lastVerified: "2026-12-07"
   },
   {
     title: "DriveTeq Track Day – August Twelve X Two 2027",
@@ -407,6 +471,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Raser Motorsports — DDT Track Day",
+    date: "2027-08-28",
+    dateLabel: "Sat, Aug 28, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Driver Development Track (DDT)",
+    category: "HPDE",
+    host: "Raser Motorsports",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Lapping / HPDE day on the Driver Development Track (DDT) at Canadian Tire Motorsport Park. Session times and cost have not been published by Raser Motorsports; registration announcement to come.",
+    register: "",
+    source: "https://www.raser.ca/",
+    lastVerified: "2026-12-07"
+  },
+  {
     title: "DriveTeq OPEN TRACK Day – August 2027",
     date: "2027-08-31",
     dateLabel: "Tue, Aug 31, 2027",
@@ -437,6 +517,22 @@ window.OTD_EVENTS = [
     register: "https://driveteq.ca/events/driveteq-track-day-most-wonderful-time-of-the-year-2027/",
     source: "https://driveteq.ca/events/driveteq-track-day-most-wonderful-time-of-the-year-2027/",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "Raser Motorsports — DDT Track Day",
+    date: "2027-09-11",
+    dateLabel: "Sat, Sep 11, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Driver Development Track (DDT)",
+    category: "HPDE",
+    host: "Raser Motorsports",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "Lapping / HPDE day on the Driver Development Track (DDT) at Canadian Tire Motorsport Park. Session times and cost have not been published by Raser Motorsports; registration announcement to come.",
+    register: "",
+    source: "https://www.raser.ca/",
+    lastVerified: "2026-12-07"
   },
   {
     title: "DriveTeq Track Day – Dancing in the Sunshine 2027",
