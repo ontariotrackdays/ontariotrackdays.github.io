@@ -23,38 +23,6 @@
 // }
 window.OTD_EVENTS = [
   {
-    title: "Open Car Lapping — Bonus Session",
-    date: "2026-12-02",
-    dateLabel: "Wed, Dec 2, 2026",
-    track: "Toronto Motorsports Park",
-    configuration: "",
-    category: "Lapping",
-    host: "Toronto Motorsports Park",
-    times: "11:00 AM – 4:00 PM",
-    cost: "$100 (at the track)",
-    novice: true,
-    notes: "Bonus session — the 2026 season has wrapped and TMP is running weather-dependent bonus lapping days, announced on its social media a few days ahead. Open Car Lapping & Drifting day, split into dedicated segments for drifting and Open Car Lapping. Pay at the track.",
-    register: "",
-    source: "https://www.facebook.com/reel/1622026319674804",
-    lastVerified: "2026-12-01"
-  },
-  {
-    title: "Open Car Lapping — Bonus Session",
-    date: "2026-12-05",
-    dateLabel: "Sat, Dec 5, 2026",
-    track: "Toronto Motorsports Park",
-    configuration: "",
-    category: "Lapping",
-    host: "Toronto Motorsports Park",
-    times: "10:00 AM – 4:00 PM",
-    cost: "$100 (at the track)",
-    novice: true,
-    notes: "Bonus session — the 2026 season has wrapped and TMP is running weather-dependent bonus lapping days, announced on its social media a few days ahead. Open Car Lapping & Drifting day, split into dedicated segments for drifting and Open Car Lapping. Pay at the track.",
-    register: "",
-    source: "https://www.facebook.com/reel/1511975437665552",
-    lastVerified: "2026-12-04"
-  },
-  {
     title: "Winter Driving School",
     date: "2027-01-09",
     dateLabel: "Sat, Jan 9, 2027",
@@ -149,6 +117,22 @@ window.OTD_EVENTS = [
     register: "https://torontomotorsportspark.com/the-apex-experience/",
     source: "https://torontomotorsportspark.com/the-apex-experience/",
     lastVerified: "2026-12-01"
+  },
+  {
+    title: "Trillium DE at CTMP (April 23–25)",
+    date: "2027-04-23",
+    dateLabel: "Fri–Sun, Apr 23–25, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "School",
+    host: "Trillium BMW CCA",
+    times: "",
+    cost: "2-day Sat/Sun $930 (incl. HST); 3-day Fri–Sun (pre-approved Solo / qualified A only) $1,300; Solo 1-day Fri $650; Solo 1-day Sat or Sun $600; Solo Fri/Sat 2-day $1,000; $75 late fee from the Friday one week before",
+    novice: true,
+    notes: "Advanced Driving School (DE) at Canadian Tire Motorsport Park — Grand Prix Circuit. Saturday and Sunday: on-track and classroom sessions for all levels, novice through advanced. Friday lapping is only for pre-approved Solo drivers, instructors and eligible A-group students. Session times have not been published.",
+    register: "https://kr.motorsportreg.com/events/trillium-de-at-ctmp-april-23-25-canadian-tire-motorsport-park-gp-bmw-cca-172767",
+    source: "https://kr.motorsportreg.com/events/trillium-de-at-ctmp-april-23-25-canadian-tire-motorsport-park-gp-bmw-cca-172767",
+    lastVerified: "2026-12-08"
   },
   {
     title: "Driver Education (DE) Weekend",
@@ -277,6 +261,22 @@ window.OTD_EVENTS = [
     register: "https://driveteq.ca/events/driveteq-open-track-day-june-2027/",
     source: "https://driveteq.ca/events/driveteq-open-track-day-june-2027/",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "Trillium DE at CTMP (June 4–6)",
+    date: "2027-06-04",
+    dateLabel: "Fri–Sun, Jun 4–6, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "School",
+    host: "Trillium BMW CCA",
+    times: "",
+    cost: "",
+    novice: true,
+    notes: "Advanced Driving School (DE) at Canadian Tire Motorsport Park — Grand Prix Circuit. Saturday and Sunday: on-track and classroom sessions for all levels, novice through advanced. Friday lapping is only for pre-approved Solo drivers, instructors and eligible A-group students. Session times have not been published. Individual-event cost has not been published; 2027 early-bird multi-event packages are on sale until January 24, 2027 via the source page.",
+    register: "https://w.motorsportreg.com/events/2027-early-bird-de-packages-canadian-tire-motorsport-park-gp-bmw-cca-trillium-526527",
+    source: "https://w.motorsportreg.com/events/2027-early-bird-de-packages-canadian-tire-motorsport-park-gp-bmw-cca-trillium-526527",
+    lastVerified: "2026-12-08"
   },
   {
     title: "Driver Education (DE) Weekend",
@@ -519,6 +519,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Trillium DE at CTMP (September 10–12)",
+    date: "2027-09-10",
+    dateLabel: "Fri–Sun, Sep 10–12, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "School",
+    host: "Trillium BMW CCA",
+    times: "",
+    cost: "",
+    novice: true,
+    notes: "Advanced Driving School (DE) at Canadian Tire Motorsport Park — Grand Prix Circuit. Saturday and Sunday: on-track and classroom sessions for all levels, novice through advanced. Friday lapping is only for pre-approved Solo drivers, instructors and eligible A-group students. Session times have not been published. Individual-event cost has not been published; 2027 early-bird multi-event packages are on sale until January 24, 2027 via the source page.",
+    register: "https://w.motorsportreg.com/events/2027-early-bird-de-packages-canadian-tire-motorsport-park-gp-bmw-cca-trillium-526527",
+    source: "https://w.motorsportreg.com/events/2027-early-bird-de-packages-canadian-tire-motorsport-park-gp-bmw-cca-trillium-526527",
+    lastVerified: "2026-12-08"
+  },
+  {
     title: "Raser Motorsports — DDT Track Day",
     date: "2027-09-11",
     dateLabel: "Sat, Sep 11, 2027",
@@ -613,5 +629,21 @@ window.OTD_EVENTS = [
     register: "https://pcaucr.org/ucrevent/october-driver-education-de-ctmp-2/",
     source: "https://pcaucr.org/ucrevent/october-driver-education-de-ctmp-2/",
     lastVerified: "2026-12-01"
+  },
+  {
+    title: "Trillium DE at CTMP (October 22–24)",
+    date: "2027-10-22",
+    dateLabel: "Fri–Sun, Oct 22–24, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "School",
+    host: "Trillium BMW CCA",
+    times: "",
+    cost: "",
+    novice: true,
+    notes: "Advanced Driving School (DE) at Canadian Tire Motorsport Park — Grand Prix Circuit. Saturday and Sunday: on-track and classroom sessions for all levels, novice through advanced. Friday lapping is only for pre-approved Solo drivers, instructors and eligible A-group students. Session times have not been published. Individual-event cost has not been published; 2027 early-bird multi-event packages are on sale until January 24, 2027 via the source page.",
+    register: "https://w.motorsportreg.com/events/2027-early-bird-de-packages-canadian-tire-motorsport-park-gp-bmw-cca-trillium-526527",
+    source: "https://w.motorsportreg.com/events/2027-early-bird-de-packages-canadian-tire-motorsport-park-gp-bmw-cca-trillium-526527",
+    lastVerified: "2026-12-08"
   },
 ];
