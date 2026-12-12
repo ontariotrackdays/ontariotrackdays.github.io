@@ -23,7 +23,7 @@
 // }
 window.OTD_EVENTS = [
   {
-    title: "TMP Open Car Lapping — Bonus Session",
+    title: "TMP Drifting & Open Car Lapping — Bonus Session",
     date: "2026-12-12",
     dateLabel: "Sat, Dec 12, 2026",
     track: "Toronto Motorsports Park",
@@ -33,10 +33,10 @@ window.OTD_EVENTS = [
     times: "11:00 AM – 4:00 PM",
     cost: "$100 (at the track)",
     novice: true,
-    notes: "Bonus session — weather dependent; announced Dec 8 on TMP socials. Open Car Lapping & Drifting day split into dedicated segments. Registration and payment at the track, no advance booking.",
+    notes: "Bonus session — weather dependent. Combined Drifting & Open Car Lapping session, alternating dedicated drifting and Open Car Lapping segments. Registration and payment at the track, no pre-registration. Possibly the last session of 2026.",
     register: "",
-    source: "https://www.facebook.com/reel/1836155377530996",
-    lastVerified: "2026-12-09"
+    source: "https://www.facebook.com/reel/1697829022036104/",
+    lastVerified: "2026-12-11"
   },
   {
     title: "Winter Driving School",
