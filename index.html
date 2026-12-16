@@ -136,11 +136,21 @@
   .logohead img.dirlogo { height:54px; width:auto; min-width:54px; max-width:150px; object-fit:contain; border-radius:10px; background:#fff; border:1px solid var(--line); padding:4px; box-sizing:border-box; }
   .logohead img.dirlogo.dark { background:#1c2430; border-color:#1c2430; }
   .logohead.lg img.dirlogo { height:80px; max-width:230px; }
-  .chiprow { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:6px 0; }
-  .chiplabel { font-size:14px; font-weight:600; color:var(--mut); margin-right:2px; }
-  .chip { border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 12px; font-size:14px; cursor:pointer; color:var(--ink); }
-  .chip:hover { border-color:var(--accent); }
-  .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  .filterbtns { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:6px 0; align-items:center; }
+  .filterbtn { border:1px solid var(--line); background:#fff; border-radius:8px; padding:11px 12px; font-size:15px; cursor:pointer; color:var(--ink); text-align:left; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .filterbtn:hover { border-color:var(--accent); }
+  .filterbtn.on { border-color:var(--accent); font-weight:600; }
+  .filterbtn .caret { float:right; color:var(--mut); }
+  .novicerow { display:flex; align-items:center; gap:10px; }
+  .novicerow label { font-size:15px; display:flex; align-items:center; gap:7px; }
+  #sheetOverlay { position:fixed; inset:0; background:rgba(10,14,20,.45); z-index:60; }
+  #filterSheet { position:fixed; left:50%; transform:translateX(-50%); bottom:0; width:min(560px,100vw); max-height:82vh; overflow-y:auto; background:#fff; z-index:61; border-radius:16px 16px 0 0; box-shadow:0 -6px 24px rgba(0,0,0,.25); padding:18px 20px 24px; box-sizing:border-box; }
+  #filterSheet h3 { margin:0 0 2px; font-size:18px; }
+  #filterSheet .hint { margin:0 0 10px; font-size:14px; color:var(--mut); }
+  #sheetOptions label { display:flex; align-items:center; gap:10px; padding:9px 2px; font-size:16px; cursor:pointer; }
+  #sheetOptions input { width:19px; height:19px; flex:none; }
+  .sheetfoot { display:flex; align-items:center; margin-top:12px; }
+  .sheetfoot .spacer { flex:1; }
   .tagchip { font-size:12px; padding:3px 9px; border:1px solid var(--border, #d4d4d4); border-radius:999px; color:var(--mut); }
 </style>
 </head>
@@ -213,12 +223,29 @@
       <p class="notice sample" id="sampleBanner" hidden><strong>Sample preview only.</strong> The listings below are dummy entries built from 2026 season patterns so the layout can be checked — they are <strong>not</strong> real 2027 announcements, the prices are samples, and the Register buttons are dummies.</p>
       <div class="filters">
         <input type="text" id="fSearch" placeholder="Search title, host, track…" aria-label="Search listings">
-        <select id="fMonth" aria-label="Filter by month"><option value="">All months</option></select>
-        <label><input type="checkbox" id="fNovice"> Novice welcome</label>
-        <button class="btn ghost" id="clearFilters">Clear</button>
       </div>
-      <div class="chiprow" id="trackChips" role="group" aria-label="Filter by track (pick any number)"><span class="chiplabel">Track:</span></div>
-      <div class="chiprow" id="catChips" role="group" aria-label="Filter by category (pick any number)"><span class="chiplabel">Category:</span></div>
+      <div class="filterbtns">
+        <button type="button" class="filterbtn" id="trackBtn" aria-haspopup="dialog">Track: All <span class="caret">▾</span></button>
+        <button type="button" class="filterbtn" id="catBtn" aria-haspopup="dialog">Category: All <span class="caret">▾</span></button>
+      </div>
+      <div class="filterbtns">
+        <button type="button" class="filterbtn" id="monthBtn" aria-haspopup="dialog">Month: All <span class="caret">▾</span></button>
+        <div class="novicerow">
+          <label><input type="checkbox" id="fNovice"> Novice welcome only</label>
+          <button class="btn ghost" id="clearFilters">Clear</button>
+        </div>
+      </div>
+      <div id="sheetOverlay" hidden></div>
+      <div id="filterSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+        <h3 id="sheetTitle"></h3>
+        <p class="hint" id="sheetHint"></p>
+        <div id="sheetOptions"></div>
+        <div class="sheetfoot">
+          <button type="button" class="btn ghost" id="sheetClear">Clear</button>
+          <span class="spacer"></span>
+          <button type="button" class="btn" id="sheetDone">Done</button>
+        </div>
+      </div>
       <p id="count"></p>
       <div id="list"></div>
       <div class="panel" style="margin-top:14px">
@@ -588,7 +615,7 @@
     <p>Ontario Track Days+ is a free community resource curated by Paul Murray. Listings are taken from organizer-published sources and show a last-verified date. Spotted an error? Email <a href="mailto:ontariotrackdays@gmail.com">ontariotrackdays@gmail.com</a>.</p>
     <p>Track, organizer and shop logos belong to their respective owners and are shown only to identify each venue, organizer or shop.</p>
     <p><a href="https://docs.google.com/spreadsheets/d/1E3V78O6qYAWK9xRD9XsDwDtrm19LgKwgrkD-NqzuGLU/edit" target="_blank" rel="noopener">Full list (spreadsheet)</a> · <a href="https://calendar.google.com/calendar/embed?src=14d3bde203e23c82b7e6cb86b358c0013cf8026a773796597442e211915ac5f8%40group.calendar.google.com&amp;ctz=America%2FToronto" target="_blank" rel="noopener">View the calendar</a> · <a href="https://calendar.google.com/calendar/ical/14d3bde203e23c82b7e6cb86b358c0013cf8026a773796597442e211915ac5f8@group.calendar.google.com/public/basic.ics">Calendar feed (ICS)</a> · <a href="privacy.html">Privacy policy</a></p>
-    <p>v39</p>
+    <p>v40</p>
   </div>
 </footer>
 <script data-goatcounter="https://ontariotrackdays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -648,64 +675,125 @@
   /* ---------- filters ---------- */
   var listEl = document.getElementById('list'), countEl = document.getElementById('count');
   var fSearch = document.getElementById('fSearch'),
-      fMonth = document.getElementById('fMonth'),
       fNovice = document.getElementById('fNovice');
-  function fill(sel, vals) { vals.forEach(function (v) { var o = document.createElement('option'); o.value = v; o.textContent = v; sel.appendChild(o); }); }
-  fill(fMonth, Array.from(new Set(events.map(function (e) { return e.date.slice(0, 7); }))).sort());
-  /* Multi-select track/category chips (OR within a group, AND across groups,
-     empty set = All), persisted like the app's filters. */
+  /* Compact filter buttons + bottom sheet (v40, matching the app v0.5.6):
+     Track/Category multi-select checkboxes (OR within a group, AND across
+     groups, empty = All), Month single-select, persisted like the app. */
   var filters = load('filters_v1', { search: '', tracks: [], cats: [], month: '', novice: false });
   if (!Array.isArray(filters.tracks)) filters.tracks = [];
   if (!Array.isArray(filters.cats)) filters.cats = [];
   function saveFilters() { store('filters_v1', filters); }
-  function buildChips(containerId, vals, chosen, onChange) {
-    var c = document.getElementById(containerId);
-    function chip(label, value) {
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'chip'; b.textContent = label;
-      b.setAttribute('aria-pressed', 'false');
-      b.addEventListener('click', function () {
-        if (value === null) { chosen.length = 0; }
-        else {
-          var i = chosen.indexOf(value);
-          if (i > -1) chosen.splice(i, 1); else chosen.push(value);
-        }
-        paint(); onChange();
-      });
-      c.appendChild(b);
-      return b;
-    }
-    var allBtn = chip('All', null);
-    var btns = vals.map(function (v) { return [v, chip(v, v)]; });
-    function paint() {
-      allBtn.className = 'chip' + (chosen.length ? '' : ' on');
-      allBtn.setAttribute('aria-pressed', chosen.length ? 'false' : 'true');
-      btns.forEach(function (pair) {
-        var on = chosen.indexOf(pair[0]) > -1;
-        pair[1].className = 'chip' + (on ? ' on' : '');
-        pair[1].setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-    }
-    paint();
-    return paint;
+  function shortTrack(t) {
+    if (t.indexOf('Toronto Motorsports') > -1) return 'TMP';
+    if (t.indexOf('Canadian Tire') > -1) return 'CTMP';
+    if (t.indexOf('Shannonville') > -1) return 'Shannonville';
+    if (t.indexOf('Calabogie') > -1) return 'Calabogie';
+    if (t.indexOf('Grand Bend') > -1) return 'Grand Bend';
+    if (t.indexOf('Oro') > -1) return 'Oro';
+    return t;
   }
-  var paintTrackChips = buildChips('trackChips',
-    Array.from(new Set(events.map(function (e) { return e.track; }))).sort(),
-    filters.tracks, function () { saveFilters(); render(); });
-  var paintCatChips = buildChips('catChips',
-    Array.from(new Set(events.map(function (e) { return e.category; }))).sort(),
-    filters.cats, function () { saveFilters(); render(); });
+  function summaryOf(chosen, label) {
+    if (!chosen.length) return 'All';
+    var first = label(chosen[0]);
+    return chosen.length === 1 ? first : first + ' +' + (chosen.length - 1);
+  }
+  function toggleIn(arr, val) {
+    var i = arr.indexOf(val);
+    if (i > -1) arr.splice(i, 1); else arr.push(val);
+  }
+  var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function monthLabel(ym) {
+    var p = String(ym).split('-');
+    return (MONTH_NAMES[+p[1] - 1] || ym) + ' ' + p[0];
+  }
+  function uniqSorted(vals) { return Array.from(new Set(vals)).sort(); }
+  var trackVals = uniqSorted(events.map(function (e) { return e.track; }));
+  var catVals = uniqSorted(events.map(function (e) { return e.category; }));
+  var monthVals = uniqSorted(events.map(function (e) { return e.date.slice(0, 7); }));
+  function paintFilterBtns() {
+    var tb = document.getElementById('trackBtn'), cb = document.getElementById('catBtn'), mb = document.getElementById('monthBtn');
+    tb.innerHTML = 'Track: ' + esc(summaryOf(filters.tracks, shortTrack)) + ' <span class="caret">▾</span>';
+    tb.className = 'filterbtn' + (filters.tracks.length ? ' on' : '');
+    cb.innerHTML = 'Category: ' + esc(summaryOf(filters.cats, function (c) { return c; })) + ' <span class="caret">▾</span>';
+    cb.className = 'filterbtn' + (filters.cats.length ? ' on' : '');
+    mb.innerHTML = 'Month: ' + esc(filters.month ? monthLabel(filters.month) : 'All') + ' <span class="caret">▾</span>';
+    mb.className = 'filterbtn' + (filters.month ? ' on' : '');
+  }
+  var sheetKind = null;
+  function closeSheet() {
+    sheetKind = null;
+    document.getElementById('sheetOverlay').hidden = true;
+    document.getElementById('filterSheet').hidden = true;
+  }
+  function openSheet(kind) {
+    sheetKind = kind;
+    var title = document.getElementById('sheetTitle'),
+        hint = document.getElementById('sheetHint'),
+        box = document.getElementById('sheetOptions');
+    box.innerHTML = '';
+    function optionRow(value, label, checked, type, onPick) {
+      var lab = document.createElement('label');
+      var input = document.createElement('input');
+      input.type = type; input.checked = checked;
+      if (type === 'radio') input.name = 'sheetMonth';
+      input.addEventListener('change', function () { onPick(value, input.checked); });
+      lab.appendChild(input);
+      lab.appendChild(document.createTextNode(label));
+      box.appendChild(lab);
+    }
+    if (kind === 'month') {
+      title.textContent = 'Month';
+      hint.textContent = 'Pick one month, or all of them.';
+      optionRow('', 'All months', !filters.month, 'radio', function () {
+        filters.month = ''; saveFilters(); paintFilterBtns(); render(); closeSheet();
+      });
+      var months = monthVals.slice();
+      if (filters.month && months.indexOf(filters.month) === -1) months.push(filters.month);
+      months.sort().forEach(function (m) {
+        optionRow(m, monthLabel(m), filters.month === m, 'radio', function () {
+          filters.month = m; saveFilters(); paintFilterBtns(); render(); closeSheet();
+        });
+      });
+    } else {
+      var isTrack = kind === 'track';
+      var chosen = isTrack ? filters.tracks : filters.cats;
+      var vals = (isTrack ? trackVals : catVals).slice();
+      chosen.forEach(function (v) { if (vals.indexOf(v) === -1) vals.push(v); });
+      title.textContent = isTrack ? 'Track' : 'Category';
+      hint.textContent = 'Pick any number — none picked means all.';
+      vals.forEach(function (v) {
+        optionRow(v, v, chosen.indexOf(v) > -1, 'checkbox', function () {
+          toggleIn(chosen, v); saveFilters(); paintFilterBtns(); render();
+        });
+      });
+    }
+    document.getElementById('sheetOverlay').hidden = false;
+    document.getElementById('filterSheet').hidden = false;
+  }
+  document.getElementById('trackBtn').addEventListener('click', function () { openSheet('track'); });
+  document.getElementById('catBtn').addEventListener('click', function () { openSheet('category'); });
+  document.getElementById('monthBtn').addEventListener('click', function () { openSheet('month'); });
+  document.getElementById('sheetDone').addEventListener('click', closeSheet);
+  document.getElementById('sheetOverlay').addEventListener('click', closeSheet);
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && sheetKind) closeSheet(); });
+  document.getElementById('sheetClear').addEventListener('click', function () {
+    if (sheetKind === 'track') filters.tracks.length = 0;
+    else if (sheetKind === 'category') filters.cats.length = 0;
+    else if (sheetKind === 'month') filters.month = '';
+    saveFilters(); paintFilterBtns(); render();
+    if (sheetKind) openSheet(sheetKind);
+  });
   fSearch.value = filters.search || '';
-  if (filters.month) fMonth.value = filters.month;
   fNovice.checked = !!filters.novice;
-  function filtersActive() { return !!(fSearch.value || filters.tracks.length || filters.cats.length || fMonth.value || fNovice.checked); }
+  paintFilterBtns();
+  function filtersActive() { return !!(fSearch.value || filters.tracks.length || filters.cats.length || filters.month || fNovice.checked); }
   function matches(e) {
     var q = fSearch.value.trim().toLowerCase();
     var hay = (e.title + ' ' + e.track + ' ' + e.host + ' ' + e.category + ' ' + (e.notes || '')).toLowerCase();
     return (!q || hay.indexOf(q) > -1) &&
            (!filters.tracks.length || filters.tracks.indexOf(e.track) > -1) &&
            (!filters.cats.length || filters.cats.indexOf(e.category) > -1) &&
-           (!fMonth.value || e.date.slice(0, 7) === fMonth.value) &&
+           (!filters.month || e.date.slice(0, 7) === filters.month) &&
            (!fNovice.checked || e.novice === true);
   }
 
@@ -796,15 +884,14 @@
       : '<p class="subcount">Nothing saved yet — tap ☆ Save on any listing and it will wait for you here.</p>';
     wireSaveButtons(document.getElementById('savedList'));
   }
-  fMonth.addEventListener('change', function () { filters.month = fMonth.value; saveFilters(); render(); });
   fNovice.addEventListener('change', function () { filters.novice = fNovice.checked; saveFilters(); render(); });
   fSearch.addEventListener('input', function () { filters.search = fSearch.value; saveFilters(); render(); });
   document.getElementById('clearFilters').addEventListener('click', function () {
     fSearch.value = ''; filters.search = '';
     filters.tracks.length = 0; filters.cats.length = 0;
-    fMonth.value = ''; filters.month = '';
+    filters.month = '';
     fNovice.checked = false; filters.novice = false;
-    paintTrackChips(); paintCatChips();
+    paintFilterBtns();
     saveFilters(); render();
   });
   function socChips(socials) {
@@ -914,7 +1001,7 @@
       filters.tracks.length = 0;
       if (has) { filters.tracks.push(base); fSearch.value = ''; filters.search = ''; }
       else { fSearch.value = base; filters.search = base; }
-      paintTrackChips();
+      paintFilterBtns();
       saveFilters(); render();
       showView('events');
     });
