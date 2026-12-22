@@ -183,6 +183,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-12-01"
   },
   {
+    title: "Perry Performance Calabogie Lapping & Racing School",
+    date: "2027-05-01",
+    dateLabel: "Sat–Sun, May 1–2, 2027",
+    track: "Calabogie Motorsports Park",
+    configuration: "",
+    category: "Racing School",
+    host: "Perry Performance / ASE Lapping Club",
+    times: "",
+    cost: "$1,400 taxes incl. before Mar 1, 2027; $1,500 after",
+    novice: true,
+    notes: "Two-day intensive lapping and racing school in your own car: theory and on-track sessions with personalized coaching, for beginners through experienced drivers. Qualified drivers may earn a race licence. Session times and track configuration have not been published. Contact Carl at carl@perryautolaval.com or 450-662-6927.",
+    register: "",
+    source: "https://www.facebook.com/100029109776877/posts/1989019908744982/",
+    lastVerified: "2026-12-22"
+  },
+  {
     title: "Ontario Time Attack — School & Lapping Day 1",
     date: "2027-05-02",
     dateLabel: "Sun, May 2, 2027",
