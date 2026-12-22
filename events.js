@@ -407,6 +407,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-12-15",
   },
   {
+    title: "SPDA Track Day",
+    date: "2027-05-16",
+    dateLabel: "Sun, May 16, 2027",
+    track: "CTMP Driver Development Track (DDT)",
+    configuration: "Driver Development Track (DDT)",
+    category: "Lapping",
+    host: "SPDA",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "SPDA track day at CTMP Driver Development Track (DDT). Dates confirmed by SPDA (Malcolm Victor) Dec 22, 2026; times, pricing and registration details not yet published.",
+    register: "https://spda-online.ca/",
+    source: "https://spda-online.ca/",
+    lastVerified: "2026-12-22"
+  },
+  {
     title: "Infinite Motorsports Track Day",
     date: "2027-05-17",
     dateLabel: "Mon, May 17, 2027",
@@ -951,6 +967,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-12-22"
   },
   {
+    title: "SPDA Track Day",
+    date: "2027-08-21",
+    dateLabel: "Sat, Aug 21, 2027",
+    track: "CTMP Driver Development Track (DDT)",
+    configuration: "Driver Development Track (DDT)",
+    category: "Lapping",
+    host: "SPDA",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "SPDA track day at CTMP Driver Development Track (DDT). Dates confirmed by SPDA (Malcolm Victor) Dec 22, 2026; times, pricing and registration details not yet published.",
+    register: "https://spda-online.ca/",
+    source: "https://spda-online.ca/",
+    lastVerified: "2026-12-22"
+  },
+  {
     title: "DriveTeq Track Day – Back to School 2027",
     date: "2027-08-23",
     dateLabel: "Mon, Aug 23, 2027",
@@ -1109,6 +1141,22 @@ window.OTD_EVENTS = [
     register: "",
     source: "https://www.raser.ca/",
     lastVerified: "2026-12-07"
+  },
+  {
+    title: "SPDA Track Day",
+    date: "2027-09-12",
+    dateLabel: "Sun, Sep 12, 2027",
+    track: "CTMP Driver Development Track (DDT)",
+    configuration: "Driver Development Track (DDT)",
+    category: "Lapping",
+    host: "SPDA",
+    times: "",
+    cost: "",
+    novice: false,
+    notes: "SPDA track day at CTMP Driver Development Track (DDT). Dates confirmed by SPDA (Malcolm Victor) Dec 22, 2026; times, pricing and registration details not yet published.",
+    register: "https://spda-online.ca/",
+    source: "https://spda-online.ca/",
+    lastVerified: "2026-12-22"
   },
   {
     title: "Motion Monday",
