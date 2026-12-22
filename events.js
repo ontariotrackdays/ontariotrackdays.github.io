@@ -558,13 +558,13 @@ window.OTD_EVENTS = [
     configuration: "Grand Prix Circuit",
     category: "Special Event — Lapping",
     host: "VARAC",
-    times: "",
+    times: "7:00 AM – 5:00 PM",
     cost: "$475",
     novice: false,
-    notes: "Street Car Lapping sessions are offered on Thursday, June 17, 2027 as part of the VARAC Vintage Grand Prix Track Orientation / Test Day (47th Vintage Grand Prix, June 17-20, 2027). Drivers for the Street Car Lapping require only a valid provincial driving licence in good standing. Thursday Street Car Lapping entry is $475.00 on MotorsportReg (a Thursday guest option is offered in registration); session times have not yet been published by VARAC.",
+    notes: "Street Car Lapping sessions are offered on Thursday, June 17, 2027 as part of the VARAC Vintage Grand Prix Track Orientation / Test Day (47th Vintage Grand Prix, June 17-20, 2027). Drivers for the Street Car Lapping require only a valid provincial driving licence in good standing. Thursday Street Car Lapping entry is $475.00 on MotorsportReg (a Thursday guest option is offered in registration). Arrive early for prep: based on the 2026 running, drivers' meeting 8:30 AM, street lappers' meeting 8:45 AM, cars on track from 9:00 AM with run groups rotating every 30 minutes (2 sessions morning, 2 after lunch); 2027 schedule to be confirmed by VARAC.",
     register: "https://varac.motorsportreg.com/events/2027-varac-vintage-grand-prix-canadian-tire-motorsport-park-canada-621862",
     source: "https://varac.motorsportreg.com/events/2027-varac-vintage-grand-prix-canadian-tire-motorsport-park-canada-621862",
-    lastVerified: "2026-12-10"
+    lastVerified: "2026-12-22"
   },
   {
     title: "DriveTeq Track Day – Canada 160 Day Kick-Off",
