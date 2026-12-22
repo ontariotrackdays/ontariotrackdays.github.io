@@ -39,6 +39,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "DriveTeq Extreme Winter Advanced Driver Training",
+    date: "2027-01-22",
+    dateLabel: "Fri, Jan 22 – Sun, Jan 24, 2027",
+    track: "Stoco Lake",
+    configuration: "Ice course",
+    category: "Winter Lapping",
+    host: "DriveTeq",
+    times: "9:30 AM – 4:30 PM",
+    cost: "$675 + HST ($762.75) per day",
+    novice: true,
+    notes: "Ice driving training on Stoco Lake at Stoco Lake Lodge, Tweed — weather permitting. 1-day format (pick any day of the weekend); 2 groups (Novice/Intermediate and Intermediate/Advanced), est. 2 hours+ track time per day. Drive your own vehicle or rent a studded-tire Lexus ice racer ($650 + HST/day). Optional shared coaching $425 + HST/day. No refunds for weather or mechanical issues; runs ice, snow, rain or shine.",
+    register: "https://driveteq.ca/events/extreme-winter-advanced-driver-training-jan-22-23-or-24-2027/",
+    source: "https://driveteq.ca/events/extreme-winter-advanced-driver-training-jan-22-23-or-24-2027/",
+    lastVerified: "2026-12-22"
+  },
+  {
     title: "Winter Driving School",
     date: "2027-01-30",
     dateLabel: "Sat, Jan 30, 2027",
@@ -55,6 +71,38 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "DriveTeq Extreme Winter Advanced Driver Training",
+    date: "2027-02-05",
+    dateLabel: "Fri, Feb 5 – Sun, Feb 7, 2027",
+    track: "Stoco Lake",
+    configuration: "Ice course",
+    category: "Winter Lapping",
+    host: "DriveTeq",
+    times: "9:30 AM – 4:30 PM",
+    cost: "$675 + HST ($762.75) per day",
+    novice: true,
+    notes: "Ice driving training on Stoco Lake at Stoco Lake Lodge, Tweed — weather permitting. 1-day format (pick any day of the weekend); 2 groups (Novice/Intermediate and Intermediate/Advanced), est. 2 hours+ track time per day. Drive your own vehicle or rent a studded-tire Lexus ice racer ($650 + HST/day). Optional shared coaching $425 + HST/day. No refunds for weather or mechanical issues; runs ice, snow, rain or shine.",
+    register: "https://driveteq.ca/events/extreme-winter-advanced-driver-training-feb-5-6-or-7-2027/",
+    source: "https://driveteq.ca/events/extreme-winter-advanced-driver-training-feb-5-6-or-7-2027/",
+    lastVerified: "2026-12-22"
+  },
+  {
+    title: "DriveTeq Extreme Winter Advanced Driver Training",
+    date: "2027-02-19",
+    dateLabel: "Fri, Feb 19 – Sun, Feb 21, 2027",
+    track: "Stoco Lake",
+    configuration: "Ice course",
+    category: "Winter Lapping",
+    host: "DriveTeq",
+    times: "9:30 AM – 4:30 PM",
+    cost: "$675 + HST ($762.75) per day",
+    novice: true,
+    notes: "Ice driving training on Stoco Lake at Stoco Lake Lodge, Tweed — weather permitting. 1-day format (pick any day of the weekend); 2 groups (Novice/Intermediate and Intermediate/Advanced), est. 2 hours+ track time per day. Drive your own vehicle or rent a studded-tire Lexus ice racer ($650 + HST/day). Optional shared coaching $425 + HST/day. No refunds for weather or mechanical issues; runs ice, snow, rain or shine.",
+    register: "https://driveteq.ca/events/extreme-winter-advanced-driver-training-february-19-20-or-21-2027/",
+    source: "https://driveteq.ca/events/extreme-winter-advanced-driver-training-february-19-20-or-21-2027/",
+    lastVerified: "2026-12-22"
+  },
+  {
     title: "Winter Driving School",
     date: "2027-02-20",
     dateLabel: "Sat, Feb 20, 2027",
@@ -69,6 +117,22 @@ window.OTD_EVENTS = [
     register: "https://www.gtrace.ca/winterdrivingschool",
     source: "https://www.gtrace.ca/winterdrivingschool",
     lastVerified: "2026-11-18"
+  },
+  {
+    title: "DriveTeq Extreme Winter Advanced Driver Training",
+    date: "2027-03-05",
+    dateLabel: "Fri, Mar 5 – Sun, Mar 7, 2027",
+    track: "Stoco Lake",
+    configuration: "Ice course",
+    category: "Winter Lapping",
+    host: "DriveTeq",
+    times: "9:30 AM – 4:30 PM",
+    cost: "$675 + HST ($762.75) per day",
+    novice: true,
+    notes: "Ice driving training on Stoco Lake at Stoco Lake Lodge, Tweed — weather permitting. 1-day format (pick any day of the weekend); 2 groups (Novice/Intermediate and Intermediate/Advanced), est. 2 hours+ track time per day. Drive your own vehicle or rent a studded-tire Lexus ice racer ($650 + HST/day). Optional shared coaching $425 + HST/day. No refunds for weather or mechanical issues; runs ice, snow, rain or shine.",
+    register: "https://driveteq.ca/schedule/",
+    source: "https://driveteq.ca/schedule/",
+    lastVerified: "2026-12-22"
   },
   {
     title: "Winter Driving School",
