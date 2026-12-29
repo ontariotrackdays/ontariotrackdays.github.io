@@ -983,6 +983,22 @@ window.OTD_EVENTS = [
     lastVerified: "2026-11-18"
   },
   {
+    title: "Pfaff All-Brands Track Day",
+    date: "2027-08-24",
+    dateLabel: "Tue, Aug 24, 2027",
+    track: "Canadian Tire Motorsport Park",
+    configuration: "Grand Prix Circuit",
+    category: "Lapping",
+    host: "Pfaff Motors Inc",
+    times: "",
+    cost: "Driver $695 plus tax; non-driving guest $100 plus tax",
+    novice: true,
+    notes: "Open to all brands. All drivers welcome, novice or experienced. Run groups: Beginner (morning sit-in class), Intermediate, Advanced. Helmets required; limited supply on site subject to availability. No motorcycles/bikes permitted. Pre-track inspection at a Pfaff dealership highly recommended; waiver on arrival if skipped. Session times not published.",
+    register: "https://www.motorsportreg.com/events/pfaff-all-brands-track-day-august-canadian-tire-motorsport-park-gp-motors-912624",
+    source: "https://www.motorsportreg.com/events/pfaff-all-brands-track-day-august-canadian-tire-motorsport-park-gp-motors-912624",
+    lastVerified: "2026-12-29"
+  },
+  {
     title: "Raser Motorsports — DDT Track Day",
     date: "2027-08-28",
     dateLabel: "Sat, Aug 28, 2027",
