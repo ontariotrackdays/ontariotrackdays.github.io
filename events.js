@@ -23,6 +23,38 @@
 // }
 window.OTD_EVENTS = [
   {
+    title: "TMP Open Car Lapping — Bonus Session",
+    date: "2027-01-01",
+    dateLabel: "Fri, Jan 1, 2027",
+    track: "Toronto Motorsports Park",
+    configuration: "",
+    category: "Lapping",
+    host: "Toronto Motorsports Park",
+    times: "11:00 AM – 4:00 PM",
+    cost: "$100 per driver, per day",
+    novice: true,
+    notes: "Bonus New Year's Day session. Combined Open Car Lapping & Drifting, alternating dedicated drifting and Open Car Lapping segments. No need to pre-register; register and pay at the track.",
+    register: "",
+    source: "https://www.facebook.com/reel/2076635483049995",
+    lastVerified: "2026-12-30"
+  },
+  {
+    title: "TMP Open Car Lapping — Bonus Session",
+    date: "2027-01-02",
+    dateLabel: "Sat, Jan 2, 2027",
+    track: "Toronto Motorsports Park",
+    configuration: "",
+    category: "Lapping",
+    host: "Toronto Motorsports Park",
+    times: "11:00 AM – 4:00 PM",
+    cost: "$100 per driver, per day",
+    novice: true,
+    notes: "Bonus New Year session. Combined Open Car Lapping & Drifting, alternating dedicated drifting and Open Car Lapping segments. No need to pre-register; register and pay at the track.",
+    register: "",
+    source: "https://www.facebook.com/reel/2076635483049995",
+    lastVerified: "2026-12-30"
+  },
+  {
     title: "DriveTeq Extreme Winter Advanced Driver Training",
     date: "2027-01-22",
     dateLabel: "Fri, Jan 22 – Sun, Jan 24, 2027",
